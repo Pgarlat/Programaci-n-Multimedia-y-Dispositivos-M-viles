@@ -1,3 +1,8 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">PracticaBotones3</string>
+    <string name="color_verde">verde</string>
+    <string name="color_red" tools:ignore="DuplicateDefinition">rojo</string>
+    <string name="app_name1" tools:ignore="DuplicateDefinition">Mi Aplicación</string>
+    <string name="continuar">Continuar</string>
+    <string name="cancelar">Cancelar</string>
 </resources>

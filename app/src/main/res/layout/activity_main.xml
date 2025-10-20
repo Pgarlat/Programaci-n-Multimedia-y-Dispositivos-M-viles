@@ -14,7 +14,8 @@
         android:backgroundTint="@color/verde"
         android:text="Continuar"
         tools:layout_editor_absoluteX="19dp"
-        tools:layout_editor_absoluteY="44dp" />
+        tools:layout_editor_absoluteY="44dp"
+        tools:ignore="MissingConstraints" />
 
     <Button
         android:id="@+id/button3"
@@ -23,6 +24,7 @@
         android:backgroundTint="@color/rojo"
         android:text="Cancelar"
         tools:layout_editor_absoluteX="200dp"
-        tools:layout_editor_absoluteY="43dp" />
+        tools:layout_editor_absoluteY="43dp"
+        tools:ignore="MissingConstraints" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

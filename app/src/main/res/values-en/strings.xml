@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PracticaBotones3</string>
+    <string name="color_verde">green</string>
+    <string name="color_red">red</string>
+    <string name="app_name1">My Aplication</string>
+    <string name="continuar">Continue</string>
+    <string name="cancelar">Cancel</string>
+</resources>
